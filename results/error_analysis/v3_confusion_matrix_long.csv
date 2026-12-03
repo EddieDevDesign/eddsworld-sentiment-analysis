@@ -1,0 +1,64 @@
+﻿scope,actual,predicted,count
+ALL EPISODES,negative,negative,0
+ALL EPISODES,negative,neutral,0
+ALL EPISODES,negative,positive,0
+ALL EPISODES,neutral,negative,47
+ALL EPISODES,neutral,neutral,303
+ALL EPISODES,neutral,positive,61
+ALL EPISODES,positive,negative,1
+ALL EPISODES,positive,neutral,22
+ALL EPISODES,positive,positive,50
+Surf & Turf Wars (Part 1),negative,negative,0
+Surf & Turf Wars (Part 1),negative,neutral,0
+Surf & Turf Wars (Part 1),negative,positive,0
+Surf & Turf Wars (Part 1),neutral,negative,8
+Surf & Turf Wars (Part 1),neutral,neutral,52
+Surf & Turf Wars (Part 1),neutral,positive,10
+Surf & Turf Wars (Part 1),positive,negative,0
+Surf & Turf Wars (Part 1),positive,neutral,6
+Surf & Turf Wars (Part 1),positive,positive,5
+The Beaster Bunny,negative,negative,0
+The Beaster Bunny,negative,neutral,0
+The Beaster Bunny,negative,positive,0
+The Beaster Bunny,neutral,negative,4
+The Beaster Bunny,neutral,neutral,69
+The Beaster Bunny,neutral,positive,4
+The Beaster Bunny,positive,negative,0
+The Beaster Bunny,positive,neutral,1
+The Beaster Bunny,positive,positive,6
+Hammer & Fail (Part 1),negative,negative,0
+Hammer & Fail (Part 1),negative,neutral,0
+Hammer & Fail (Part 1),negative,positive,0
+Hammer & Fail (Part 1),neutral,negative,5
+Hammer & Fail (Part 1),neutral,neutral,46
+Hammer & Fail (Part 1),neutral,positive,15
+Hammer & Fail (Part 1),positive,negative,0
+Hammer & Fail (Part 1),positive,neutral,5
+Hammer & Fail (Part 1),positive,positive,12
+WTFuture,negative,negative,0
+WTFuture,negative,neutral,0
+WTFuture,negative,positive,0
+WTFuture,neutral,negative,10
+WTFuture,neutral,neutral,44
+WTFuture,neutral,positive,2
+WTFuture,positive,negative,0
+WTFuture,positive,neutral,5
+WTFuture,positive,positive,7
+Fun Dead,negative,negative,0
+Fun Dead,negative,neutral,0
+Fun Dead,negative,positive,0
+Fun Dead,neutral,negative,5
+Fun Dead,neutral,neutral,47
+Fun Dead,neutral,positive,14
+Fun Dead,positive,negative,0
+Fun Dead,positive,neutral,3
+Fun Dead,positive,positive,13
+The End (Part 2),negative,negative,0
+The End (Part 2),negative,neutral,0
+The End (Part 2),negative,positive,0
+The End (Part 2),neutral,negative,15
+The End (Part 2),neutral,neutral,45
+The End (Part 2),neutral,positive,16
+The End (Part 2),positive,negative,1
+The End (Part 2),positive,neutral,2
+The End (Part 2),positive,positive,7

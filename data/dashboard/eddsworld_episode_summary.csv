@@ -1,0 +1,7 @@
+﻿episode_id,episode_title,era,comments_collected,human_reviewed,human_unlabeled,human_unclear,human_evaluable,model_v3_accuracy_on_evaluable,predicted_negative,human_negative,predicted_neutral,human_neutral,predicted_positive,human_positive
+wtfuture,WTFuture,Classic,200,100,0,32,68,0.75,29,0,144,56,27,12
+the_end_part2,The End (Part 2),Legacy,200,100,0,14,86,0.6047,33,0,117,76,50,10
+the_beaster_bunny,The Beaster Bunny,Beyond,200,100,0,16,84,0.8929,23,0,146,77,31,7
+hammer_and_fail_part1,Hammer & Fail (Part 1),Classic,200,100,0,17,83,0.6988,16,0,123,66,61,17
+fun_dead,Fun Dead,Legacy,200,100,0,18,82,0.7317,18,0,126,66,56,16
+surf_and_turf_wars_part1,Surf & Turf Wars (Part 1),Beyond,200,100,0,19,81,0.7037,24,0,148,70,28,11

@@ -1,0 +1,20 @@
+﻿era,episode_title,error_direction,count
+Beyond,Surf & Turf Wars (Part 1),neutral -> negative,8
+Beyond,Surf & Turf Wars (Part 1),neutral -> positive,10
+Beyond,Surf & Turf Wars (Part 1),positive -> neutral,6
+Beyond,The Beaster Bunny,neutral -> negative,4
+Beyond,The Beaster Bunny,neutral -> positive,4
+Beyond,The Beaster Bunny,positive -> neutral,1
+Classic,Hammer & Fail (Part 1),neutral -> negative,5
+Classic,Hammer & Fail (Part 1),neutral -> positive,15
+Classic,Hammer & Fail (Part 1),positive -> neutral,5
+Classic,WTFuture,neutral -> negative,10
+Classic,WTFuture,neutral -> positive,2
+Classic,WTFuture,positive -> neutral,5
+Legacy,Fun Dead,neutral -> negative,5
+Legacy,Fun Dead,neutral -> positive,14
+Legacy,Fun Dead,positive -> neutral,3
+Legacy,The End (Part 2),neutral -> negative,15
+Legacy,The End (Part 2),neutral -> positive,16
+Legacy,The End (Part 2),positive -> negative,1
+Legacy,The End (Part 2),positive -> neutral,2

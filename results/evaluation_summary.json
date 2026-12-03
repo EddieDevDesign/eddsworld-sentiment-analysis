@@ -1,0 +1,53 @@
+{
+  "total": 100,
+  "unlabeled": 0,
+  "unclear": 19,
+  "evaluable": 81,
+  "correct": 58,
+  "accuracy": 0.7160493827160493,
+  "majority_class_baseline_accuracy": 0.9506172839506173,
+  "human_label_counts": {
+    "negative": 0,
+    "neutral": 77,
+    "positive": 4,
+    "unclear": 19
+  },
+  "classification_report": {
+    "negative": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "neutral": {
+      "precision": 0.9655172413793104,
+      "recall": 0.7272727272727273,
+      "f1-score": 0.8296296296296296,
+      "support": 77.0
+    },
+    "positive": {
+      "precision": 0.13333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.21052631578947367,
+      "support": 4.0
+    },
+    "accuracy": 0.7160493827160493,
+    "macro avg": {
+      "precision": 0.3662835249042146,
+      "recall": 0.4090909090909091,
+      "f1-score": 0.34671864847303446,
+      "support": 81.0
+    },
+    "weighted avg": {
+      "precision": 0.9244217397474103,
+      "recall": 0.7160493827160493,
+      "f1-score": 0.7990566264770294,
+      "support": 81.0
+    }
+  },
+  "label_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ]
+}

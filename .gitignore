@@ -1,0 +1,47 @@
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+client_secret*.json
+
+# React / Node.js
+node_modules/
+dist/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large trained models
+models/*.joblib
+models/*.pkl
+
+# Training dataset
+data/youtube-comments-sentiment.csv
+
+# Raw YouTube comments
+data/*_comments.csv
+
+# Human annotation files
+data/*_evaluation*.csv
+data/annotation_backups/
+
+# Prediction outputs
+data/*_predictions*.csv
+
+# Temporary files
+*.log
+*.tmp

@@ -1,0 +1,28 @@
+﻿test_group,changed_factor,variant,comment_text,predicted_sentiment,predicted_confidence,p_negative,p_neutral,p_positive
+Matt leaves / emoticon,ending,control,"Welp, Matt left",positive,0.5692,0.0969,0.3339,0.5692
+Matt leaves / emoticon,ending,sad emoticon,"Welp, Matt left :(",positive,0.512,0.1369,0.3511,0.512
+Matt leaves / emoticon,ending,happy emoticon,"Welp, Matt left :)",positive,0.6223,0.0833,0.2944,0.6223
+Matt leaves / emoticon,ending,neutral emoticon,"Welp, Matt left :|",positive,0.5692,0.0969,0.3339,0.5692
+Matt leaves / emoticon,ending,uncertain emoticon,"Welp, Matt left :/",positive,0.5308,0.1016,0.3676,0.5308
+Matt leaves / emoticon,ending,crying emoji,"Welp, Matt left 😭",positive,0.5611,0.1108,0.328,0.5611
+Matt leaves / emoticon,ending,skull emoji,"Welp, Matt left 💀",positive,0.5327,0.1201,0.3471,0.5327
+Matt leaves / emoticon,ending,wilted rose emoji,"Welp, Matt left 🥀",positive,0.5692,0.0969,0.3339,0.5692
+Matt leaves / wording,opening,control,Matt left :(,positive,0.4798,0.1663,0.3539,0.4798
+Matt leaves / wording,opening,welp,"Welp, Matt left :(",positive,0.512,0.1369,0.3511,0.512
+Matt leaves / wording,opening,oh,"Oh, Matt left :(",neutral,0.5266,0.1792,0.5266,0.2942
+Matt leaves / wording,opening,sadness explicitly stated,I'm sad Matt left :(,neutral,0.4824,0.2826,0.4824,0.235
+Character name / emoticon,name,control,"Welp, Matt left :(",positive,0.512,0.1369,0.3511,0.512
+Character name / emoticon,name,Tom,"Welp, Tom left :(",positive,0.3998,0.322,0.2782,0.3998
+Character name / emoticon,name,Edd,"Welp, Edd left :(",positive,0.4473,0.2069,0.3458,0.4473
+Character name / emoticon,name,Tord,"Welp, Tord left :(",positive,0.407,0.2706,0.3225,0.407
+Character name / emoticon,name,someone,"Welp, someone left :(",negative,0.4428,0.4428,0.3356,0.2215
+Observation / emoticon,ending,control,Eduardo appeared,neutral,0.6476,0.218,0.6476,0.1344
+Observation / emoticon,ending,sad emoticon,Eduardo appeared :(,neutral,0.6061,0.2738,0.6061,0.1201
+Observation / emoticon,ending,happy emoticon,Eduardo appeared :),neutral,0.6231,0.2056,0.6231,0.1713
+Observation / emoticon,ending,skull emoji,Eduardo appeared 💀,neutral,0.6276,0.2511,0.6276,0.1213
+Clear praise / emoticon,ending,control,This episode is amazing,positive,0.7897,0.0618,0.1485,0.7897
+Clear praise / emoticon,ending,sad emoticon,This episode is amazing :(,positive,0.744,0.0904,0.1656,0.744
+Clear praise / emoticon,ending,happy emoticon,This episode is amazing :),positive,0.8182,0.0526,0.1291,0.8182
+Clear criticism / emoticon,ending,control,This episode is terrible,negative,0.6788,0.6788,0.1678,0.1534
+Clear criticism / emoticon,ending,sad emoticon,This episode is terrible :(,negative,0.7212,0.7212,0.1518,0.127
+Clear criticism / emoticon,ending,happy emoticon,This episode is terrible :),negative,0.6369,0.6369,0.1708,0.1924

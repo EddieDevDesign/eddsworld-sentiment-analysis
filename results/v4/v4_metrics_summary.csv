@@ -1,0 +1,10 @@
+﻿scope,n,accuracy,macro_f1_supported,supported_classes
+External held-out test,3000,0.6133,0.6155,"negative, neutral, positive"
+V3: Eddsworld exploratory,484,0.7293,0.6834,"neutral, positive"
+V4: Eddsworld exploratory,484,0.7169,0.6579,"neutral, positive"
+V4: Surf & Turf Wars (Part 1),81,0.716,0.5754,"neutral, positive"
+V4: The Beaster Bunny,84,0.869,0.7567,"neutral, positive"
+V4: Hammer & Fail (Part 1),83,0.7229,0.673,"neutral, positive"
+V4: WTFuture,68,0.6618,0.646,"neutral, positive"
+V4: Fun Dead,82,0.7073,0.6823,"neutral, positive"
+V4: The End (Part 2),86,0.6163,0.5897,"neutral, positive"

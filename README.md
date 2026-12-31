@@ -4,9 +4,10 @@ An exploratory Data Science project investigating how traditional machine-learni
 
 The project combines Python-based data collection, text preprocessing, machine learning, manual sentiment annotation, model evaluation, and an interactive React dashboard.
 
-**Academic release:** December 2026
+**Academic release:** December 2026 (completed and graded 100/100)  
+**Current status:** Continued research, including an additional Eddsworld episode and a separate cross-series pilot evaluation.
 
-This version represents the completed university research project. Further development may explore more advanced natural language processing techniques and a potential DigiTec showcase.
+The original six-episode results remain the frozen academic benchmark. Later experiments are documented separately, rather than silently changing the release metrics. A future showcase version may extend the work further.
 
 ---
 
@@ -29,8 +30,11 @@ The experiment focuses on the challenges of analyzing informal online discussion
 | [Model Evaluation](./evaluate_v3_metrics.py) | Evaluation metrics |
 | [Error Analysis](./analyze_model_errors.py) | Classification error analysis |
 | [Dataset Preparation](./build_master_dataset.py) | Dashboard data generation |
+| [Research Expansion](#research-expansion-post-academic-release) | New Eddsworld and cross-series evaluations |
 
 ## 3. Key Research Findings
+
+**The figures in this section describe the original academic release, not the later expansion.**
 
 The project analyzed **1,200 YouTube comments from six Eddsworld episodes** across three production eras.
 
@@ -55,7 +59,7 @@ These findings are exploratory and do not establish generalization to unseen fan
 
 ## 4. Project Scope
 
-The research covers three Eddsworld production eras, represented by two episodes each.
+**Academic-release scope:** The research covers three Eddsworld production eras, represented by two episodes each.
 
 | Era | Episodes |
 |---|---|
@@ -207,7 +211,7 @@ The results showed that V4 did not outperform V3 overall on the revised Eddsworl
 
 ## 8. Eddsworld Evaluation Results
 
-After the annotation consistency review, V3 and V4 were compared using the same 484 evaluable Eddsworld comments.
+**Frozen academic-release comparison:** After the annotation consistency review, V3 and V4 were compared using the same 484 evaluable Eddsworld comments.
 
 ### V3 vs. V4
 
@@ -312,6 +316,52 @@ These experiments were designed to investigate model sensitivity.
 
 They are not substitutes for evaluation on independently labeled real-world comments.
 
+## Research Expansion (Post-Academic Release)
+
+Following the university presentation, development continued with a new Eddsworld episode and the first evaluation on a different indie animation. **The same saved V3 classifier was used without retraining** for these tests. Their results are reported separately from the six-episode benchmark above.
+
+### Expansion datasets
+
+| Evaluation cohort | Collected | Manually annotated | Evaluable | Neutral | Positive | Negative | Unclear |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Eddsworld: *Spares* (Classic) | 200 | 100 | 85 | 71 | 13 | 1 | 15 |
+| *Next Friday: Magical Meow Meow* pilot (post-review) | 200 | 100 | 94 | 62 | 32 | 0 | 6 |
+
+The *Next Friday* pilot is an **independent series**, not an Eddsworld episode. Its annotations, prediction outputs, and evaluation reports are kept in separate paths. It has not been mixed into the Eddsworld dashboard or used to retrain V3.
+
+### Frozen V3 results by cohort
+
+| Metric | Original six Eddsworld episodes (revised labels) | *Spares* (first pass) | *Next Friday* (first pass) | *Next Friday* (post-review) |
+|---|---:|---:|---:|---:|
+| Evaluable comments | 484 | 85 | 94 | 94 |
+| Correct predictions | 353 | 64 | 67 | 69 |
+| Accuracy | 72.93% | 75.29% | 71.28% | 73.40% |
+| Neutral F1 | 0.823 | 0.835 | 0.772 | 0.786 |
+| Positive F1 | 0.543 | 0.759 | 0.754 | 0.794 |
+| Neutral/positive macro-F1* | 0.6834 | ~0.797 | ~0.763 | ~0.790 |
+
+*The neutral/positive macro-F1 is shown to aid comparison of those two classes across cohorts. **Spares also contains one human-labeled negative example**: its full three-class macro-F1 was 0.531 because the model did not correctly identify that one example. The single negative example is insufficient to characterize negative-class performance. Next Friday has no human-negative examples; its classification report's three-class macro-F1 of 0.526 after review includes an unsupported negative class and should not be confused with the two-class figure above.*
+
+### Spares: quotation and sentiment-target errors
+
+V3 made 21 mistakes on 85 evaluable *Spares* comments: 13 neutral → negative, five neutral → positive, two positive → neutral, and one negative → neutral. Several comments quoted Tom's **“Kitten shopping!”** line or other dialogue that sounded emotional when removed from its fictional context.
+
+The one negative-labeled comment expressed disappointment about **another episode**, raising a distinction between the comment's expressed sentiment and the *target* of that sentiment. This limitation is documented rather than treated as reliable evidence of video-specific dissatisfaction.
+
+### Next Friday: first cross-series evaluation
+
+The pilot provided a new community for testing the unchanged classifier. The first-pass evaluation recorded **67/94 correct (71.28% accuracy)** and approximately **0.763 neutral/positive macro-F1**. After reviewing ambiguous annotations and changing two neutral labels to positive, the post-review results were **69/94 correct (73.40%)** and approximately **0.790 neutral/positive macro-F1**.
+
+First-pass annotations and results were preserved. **The post-review improvement reflects changed human reference labels, not improved model predictions**, and the post-review figures should not be presented as an independent performance gain.
+
+Recurring errors included excited **Hatsune Miku references**, comparisons to other cartoons, and emotionally worded observations. Additional missed positive comments were written in **Spanish, Portuguese, and Arabic**, suggesting that multilingual evaluation deserves more attention. These examples identify possible weaknesses; they do not establish language-level error rates or causal mechanisms.
+
+### Interpretation and next steps
+
+These are small, nonrandom, episode-level samples with differing class distributions. Comparing raw accuracy between them is not proof of superior generalization. The pilot is useful preliminary evidence of **cross-series transfer**, not evidence that V3 would work equally well for arbitrary YouTube creators.
+
+Future expansion should prioritize additional series, fresh annotations made before seeing predictions, clearer sentiment-target conventions, multilingual evaluation, and eventually an independently held-out test set. The academic release is unchanged.
+
 ## 11. Interactive React Dashboard
 
 The React dashboard presents the results of the sentiment analysis.
@@ -345,6 +395,7 @@ eddsworld-sentiment-starter/
 |
 |-- data/
 |   |-- dashboard/
+|   |-- next_friday/              # separate cross-series pilot data (local)
 |   |-- annotation_backups/       (local)
 |   |-- *_comments.csv            (local)
 |   |-- *_evaluation*.csv         (local)
@@ -355,6 +406,8 @@ eddsworld-sentiment-starter/
 |-- results/
 |   |-- error_analysis/
 |   |-- v4/
+|   |-- spares/                    # optional summary of seventh episode
+|   |-- cross_series/next_friday/  # separate pilot reports
 |
 |-- eddsworld-dashboard/
 |   |-- public/
@@ -517,13 +570,13 @@ For stronger reproducibility, future releases should document exact dependency v
 
 The study has several limitations.
 
-**Limited episode coverage:** Only six Eddsworld episodes were analyzed.
+**Limited episode coverage:** The academic release contains six Eddsworld episodes; the subsequent expansion evaluates *Spares* and one pilot from a different series. These samples remain small.
 
 **Sampling limitations:** YouTube comments are not a random or representative sample of all viewers.
 
 **Class imbalance:** The manually evaluated comments were predominantly neutral.
 
-**Missing negative examples:** No human-labeled negative Eddsworld comments were present in the revised evaluation set, preventing reliable assessment of negative-class recall and F1.
+**Missing negative examples:** The academic Eddsworld benchmark and the Next Friday pilot contain no human-negative examples. The separate Spares cohort contains only one, which is inadequate for reliable negative-class evaluation.
 
 **Exploratory evaluation:** The same Eddsworld samples were examined during annotation review and model development. They cannot serve as an independent final test of generalization.
 
@@ -537,7 +590,7 @@ The project also aims to avoid unnecessary publication of personal information, 
 
 ## 17. Conclusion
 
-The project investigated how traditional machine-learning classifiers perform when analyzing sentiment in informal Eddsworld YouTube discussions.
+The completed academic release investigated how traditional machine-learning classifiers perform when analyzing sentiment in informal Eddsworld YouTube discussions.
 
 Across the model development process, word-level features, character-level features, class weighting, combined feature representations, and a two-stage classification architecture were explored.
 
@@ -549,7 +602,7 @@ In particular, descriptive references, nostalgia, slang, and quotations can be d
 
 The experiments also demonstrate the importance of careful annotation, error analysis, class-specific evaluation metrics, and acknowledging dataset limitations.
 
-The completed project provides a foundation for further research into domain-specific sentiment analysis.
+The completed academic project provides a foundation for further research into domain-specific sentiment analysis. Since the presentation, an unchanged V3 model has also been evaluated on *Spares* and the separate *Next Friday* pilot, with original and post-review results preserved.
 
 ## 18. Future Development
 
@@ -559,7 +612,7 @@ Potential extensions include:
 - Larger and more diverse labeled datasets
 - Independent test samples containing negative comments
 - Comparisons with established sentiment analysis models
-- Additional Eddsworld episodes
+- Further Eddsworld episodes beyond the seventh analyzed episode
 - Improved handling of fandom-specific expressions
 - Interactive comment classification
 - Expanded visualizations and public demonstrations
@@ -570,8 +623,8 @@ A more advanced version may eventually be developed for a technology exhibition 
 
 ---
 
-**Project status:** Academic version completed — December 2026.
+**Project status:** Academic version completed — December 2026; research expansion ongoing.
 
 **Primary model:** V3 — Combined word and character TF-IDF with balanced Logistic Regression.
 
-**Research focus:** Machine-learning sentiment classification and error analysis in Eddsworld YouTube comments.
+**Research focus:** Machine-learning sentiment classification and error analysis in Eddsworld YouTube comments, with a separate cross-series transfer evaluation.
